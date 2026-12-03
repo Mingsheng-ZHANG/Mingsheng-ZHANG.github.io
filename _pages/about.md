@@ -27,7 +27,7 @@ I am a Ph.D.candidate in the theoretical economics at the School of Economics, R
 - 2026.12, I am going to attend the 2026 Asia-Pacific Industrial Organization Conference and present "The Limits of Recommender Systems", Xiamen.
 
 
-<span class='url' id='/#publications'></span>
+<span class='url' id='/#selected-publications'></span>
 
 # Selected Publications 
 - [Data Network Externality and Data Collection by Monopoly Platforms](https://erj.ajcass.com/#/issue?id=121757&year=2025&issue=10&title=%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95),
