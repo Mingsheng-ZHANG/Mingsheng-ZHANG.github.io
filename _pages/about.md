@@ -53,7 +53,7 @@ I am a Ph.D.candidate in the theoretical economics at the School of Economics, R
 
 - [The Limits of Recommender Systems](https://arxiv.org/abs/2612.00886)
 
-- Transparency in Platform Recommendation: A Self-Confirming Equilibrium Analysis, work in progress
+- Transparency in Platform Recommendation: A Self-Confirming Equilibrium Analysis, draft in preparation
 
 - AI, Capability Convergence, and Wage Losses, work in progress (with Zonglai Kou, Sanxi Li and Jiarui Xu)
 
