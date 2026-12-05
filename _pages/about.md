@@ -51,7 +51,7 @@ I am a Ph.D.candidate in the theoretical economics at the School of Economics, R
 
 - [Platform Recommendation and Competition in Search Markets](https://arxiv.org/abs/2611.24464),  (with Sanxi Li and Jun Yu)
 
-- [The Limits of Recommender Systems](https://arxiv.org/abs/2612.00886)
+- [The Limits of Recommender Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749538)
 
 - Transparency in Platform Recommendation: A Self-Confirming Equilibrium Analysis, draft in preparation
 
