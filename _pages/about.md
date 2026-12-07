@@ -85,14 +85,34 @@ I am a PhD candidate in theoretical economics at the School of Economics, Renmin
 
 <span class='url' id='/#presentation'></span>
 
-<h2 id="presentation">Talks</h2>
+<h2 style="position: relative;"><span id="presentation" style="position: absolute; top: -4rem;"></span>Conference Presentations</h2>
 
-- 2025.12, **2025 Asia-Pacific Industrial Organization Conference**, The University of Queensland, Brisbane. "Artificial Intelligence, Data and Competition"
-- 2025.05, **Ninth PKU-NUS Annual International Conference on Quantitative Finance and Economics**, Peking University, Beijing. "Artificial Intelligence, Data and Competition"
-- 2024.08, **GAMES Conference**, Peking University, Beijing. “Product Returns and the Value of Search Prominence”
-- 2024.07, **35th Stony Brook Game Theory Conference**, Stony Brook University, New York. "Artificial Intelligence, Data and Competition"
-- 2024.06, **AMES Conference**, Zhejiang University, Zhejiang. “Artificial Intelligence, Data and Competition”
-- 2024.06, **BEAT Workshop**, Tsinghua University, Beijing. “Product Returns and the Value of Search Prominence”
+<h3 id="talks-2026">2026</h3>
+
+- **13th China Meeting on Game Theory and Its Applications (CMGTA)** · Wuxi, China · May<br>
+  *Product Returns and the Value of Search Prominence*
+
+<h3 id="talks-2025">2025</h3>
+
+- **Asia-Pacific Industrial Organization Conference (APIOC)** · The University of Queensland, Brisbane · December<br>
+  *Artificial Intelligence, Data and Competition*
+
+- **Ninth PKU-NUS Annual International Conference on Quantitative Finance and Economics** · Peking University, Beijing · May<br>
+  *Artificial Intelligence, Data and Competition*
+
+<h3 id="talks-2024">2024</h3>
+
+- **7th World Congress of the Game Theory Society (GAMES)** · Peking University, Beijing · August<br>
+  *Product Returns and the Value of Search Prominence*
+
+- **35th Stony Brook International Conference on Game Theory** · Stony Brook University, Stony Brook, NY · July<br>
+  *Artificial Intelligence, Data and Competition*
+
+- **Asian Meeting of the Econometric Society in China (AMES)** · Zhejiang University, Hangzhou · June<br>
+  *Artificial Intelligence, Data and Competition*
+
+- **Beijing Conference on Behavioral, Experimental and Theoretical Economics (BEAT)** · Tsinghua University, Beijing · June<br>
+  *Product Returns and the Value of Search Prominence*
 
 <span class='url' id='/#honors-and-awards'></span>
 
