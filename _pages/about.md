@@ -17,53 +17,76 @@ redirect_from:
 
 <span class='url' id='/#about-me'></span>
 
-# About Me
-I am a Ph.D.candidate in the theoretical economics at the School of Economics, Renmin University of China, advised by Sanxi Li, and expect to complete my degree in June 2027. I use microeconomic theory to study competition and welfare in digital economy, focusing on platforms, artificial intelligence, and the economics of data.
+<h1 id="about-me">About</h1>
 
+I am a PhD candidate in theoretical economics at the School of Economics, Renmin University of China, advised by Sanxi Li. My research is in industrial organization and applied microeconomic theory. I study consumer search and the design of platform recommendations, as well as the effects of data and artificial intelligence on competition and welfare.
 
-<span class='url' id='/#news'></span>
+**Expected completion** · June 2027
 
-# News
-- 2026.12, I am going to attend the 2026 Asia-Pacific Industrial Organization Conference and present "The Limits of Recommender Systems", Xiamen.
+[English CV (PDF)](CV_English.pdf){: lang="en" } · [中文简历（PDF）](CV_Chinese.pdf){: lang="zh-CN" }
 
+<span class='url' id='/#research'></span>
+
+<h2 id="research">Research</h2>
 
 <span class='url' id='/#selected-publications'></span>
 
-# Selected Publications 
-- [Data Network Externality and Data Collection by Monopoly Platforms](https://erj.ajcass.com/#/issue?id=121757&year=2025&issue=10&title=%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95),
-(corresponding author, with Sanxi Li and Xi Liu, *Economic Research Journal*, in Chinese)
+<h3 id="selected-publications">Selected Publications</h3>
 
-- [Platform Economy Antitrust in China: Progress and Prospect](https://refo.cbpt.cnki.net/portal/journal/portal/client/paper/6172ceee1004bd45c5c80eef76d493e6),
-(with Sanxi Li and Yu Chen, *Reform*, in Chinese)
+- [数据网络外部性与垄断平台数据收集](https://erj.ajcass.com/#/issue?id=121757&year=2025&issue=10&title=%E6%9C%80%E6%96%B0%E7%9B%AE%E5%BD%95){: lang="zh-CN" }<br>
+  <span lang="zh-CN">李三希、刘希、张明圣（通讯作者）。《经济研究》，2025 年第 10 期。</span>
 
-
+- [中国平台经济反垄断：进展与展望](https://refo.cbpt.cnki.net/portal/journal/portal/client/paper/6172ceee1004bd45c5c80eef76d493e6){: lang="zh-CN" }<br>
+  <span lang="zh-CN">李三希、张明圣、陈煜（通讯作者）。《改革》，2022 年第 6 期。</span>
 
 <span class='url' id='/#working-paper'></span>
 
-# Working Paper
-- [Artificial Intelligence, Data and Competition](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4741393),
-(revise and resubmit at *The Economic Journal*, with Zhang Xu and Wei Zhao, previously circulated as "Algorithmic Collusion and Price Discrimination: The Over-Usage of Data")
+<h3 id="working-paper">Working Papers</h3>
 
-- [Product Returns and the Value of Search Prominence](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4980259),
-(with Sanxi Li and Jun Yu, previously circulated as "Search Prominence with Costly Product Returns")
+- [Artificial Intelligence, Data and Competition](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4741393)<br>
+  With Zhang Xu and Wei Zhao. Revise and resubmit at *The Economic Journal*. Previously circulated as “Algorithmic Collusion and Price Discrimination: The Over-Usage of Data.”
 
-- [Who Pays for Product Returns? Advertising and Return Policies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7718740), (with Sanxi Li, Yufan Wu and Jun Yu)
+- [Product Returns and the Value of Search Prominence](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4980259)<br>
+  With Sanxi Li and Jun Yu. Previously circulated as “Search Prominence with Costly Product Returns.”
 
-- [Platform Recommendation and Competition in Search Markets](https://arxiv.org/abs/2611.24464),  (with Sanxi Li and Jun Yu)
+- [Who Pays for Product Returns? Advertising and Return Policies](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7718740)<br>
+  With Sanxi Li, Yufan Wu, and Jun Yu.
+
+- [Platform Recommendation and Competition in Search Markets](https://arxiv.org/abs/2611.24464)<br>
+  With Sanxi Li and Jun Yu.
 
 - [The Limits of Recommender Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7749538)
 
-- Transparency in Platform Recommendation: A Self-Confirming Equilibrium Analysis, draft in preparation
+<h3 id="work-in-progress">Work in Progress</h3>
 
-- AI, Capability Convergence, and Wage Losses, work in progress (with Zonglai Kou, Sanxi Li and Jiarui Xu)
+- Transparency in Platform Recommendation: A Self-Confirming Equilibrium Analysis (draft in preparation)
+- AI, Capability Convergence, and Wage Losses (with Zonglai Kou, Sanxi Li, and Jiarui Xu)
+- Search History based Price Discrimination
+- Feasible Recommendation (with Jingmin Huang)
 
-- Search History based Price Discrimination, work in progress
+<span class='url' id='/#others'></span>
 
-- Feasible Recommendation, work in progress (with Jingmin Huang)
+<h3 id="others">Other Publications</h3>
+
+- [区块链产业发展：经济特性与中美路径差异](https://kns.cnki.net/kcms2/article/abstract?v=u3UHakgXwP9jEMztCrcyH-9KpEYWcraymvTtG1iC5oMaphU5LQrsk2rG94flWL9PO5JqylZTXBhlVh1Y2Jnbj8vq2LfJvtjsFEAKDmrFIk4lNPE5EI4HY8x4GeXnv20sP50WNN2TS9Cb2_EpB1fQtQ==&uniplatform=NZKPT&language=CHS){: lang="zh-CN" }<br>
+  <span lang="zh-CN">李三希、张明圣、刘希（通讯作者）。《产业经济评论》，2024 年第 2 期。</span>
+
+- [数据要素确权与规制：模式创新与影响机制](https://xbsk.bjtu.edu.cn/CN/Y2025/V24/I3/36){: lang="zh-CN" }<br>
+  <span lang="zh-CN">李三希、张明圣、王泰茗（通讯作者）。《北京交通大学学报（社会科学版）》，2025 年第 3 期。</span>
+
+- [“学历竞赛”视域下的“双减”政策效应：教育公平与社会福利](https://kns.cnki.net/kcms2/article/abstract?v=u3UHakgXwP9Hl7k9djMBfZbPQNrw-zF0lnH8ucRt-ZnMMOq-3FrXI8_oV3AgQHBU1Lwhi2O-8wZb-IzsL7M7U4c-lISSG-fsZkwwHuu8-kVVXaqzdl6KVsKcZT1pf7dDPvvJrtkMJs_0dUxGzqBkWw==&uniplatform=NZKPT&language=CHS){: lang="zh-CN" }<br>
+  <span lang="zh-CN">丁凯、张明圣、李三希（通讯作者）。《中国人民大学教育学刊》，2026 年第 3 期。</span>
+
+<span class='url' id='/#news'></span>
+
+<h2 id="news">News</h2>
+
+- December 2026 · I will present “The Limits of Recommender Systems” at the [2026 Asia-Pacific Industrial Organization Conference](https://cmr.xmu.edu.cn/info/2268/61716.htm) in Xiamen.
 
 <span class='url' id='/#presentation'></span>
 
-# Presentation
+<h2 id="presentation">Talks</h2>
+
 - 2025.12, **2025 Asia-Pacific Industrial Organization Conference**, The University of Queensland, Brisbane. "Artificial Intelligence, Data and Competition"
 - 2025.05, **Ninth PKU-NUS Annual International Conference on Quantitative Finance and Economics**, Peking University, Beijing. "Artificial Intelligence, Data and Competition"
 - 2024.08, **GAMES Conference**, Peking University, Beijing. “Product Returns and the Value of Search Prominence”
@@ -71,10 +94,10 @@ I am a Ph.D.candidate in the theoretical economics at the School of Economics, R
 - 2024.06, **AMES Conference**, Zhejiang University, Zhejiang. “Artificial Intelligence, Data and Competition”
 - 2024.06, **BEAT Workshop**, Tsinghua University, Beijing. “Product Returns and the Value of Search Prominence”
 
-
 <span class='url' id='/#honors-and-awards'></span>
 
-# Honors and Awards
+<h2 id="honors-and-awards">Honors and Awards</h2>
+
 - *2026.11* China Information Economics Society, Innovative Paper Award.
 - *2024.06* Renmin University of China, Outstanding Graduate of RUC.
 - *2022.06* Renmin University of China, Outstanding Graduate of Beijing.
@@ -82,22 +105,8 @@ I am a Ph.D.candidate in the theoretical economics at the School of Economics, R
 
 <span class='url' id='/#educations'></span>
 
-# Educations
-- *2024.09 - now*, Renmin University of China, Ph.D. candidate in Economics. 
-- *2024.06*, Renmin University of China, M.A. in Economics. 
+<h2 id="educations">Education</h2>
+
+- *2024.09 - present*, Renmin University of China, PhD candidate in Economics.
+- *2024.06*, Renmin University of China, M.A. in Economics.
 - *2022.06*, Renmin University of China, B.S. in Economics and Mathematics.
-
-<span class='url' id='/#others'></span>
-
-# Others
-- [Blockchain Industry Development: Economic Characteristics and Sino-American Comparison](https://kns.cnki.net/kcms2/article/abstract?v=u3UHakgXwP9jEMztCrcyH-9KpEYWcraymvTtG1iC5oMaphU5LQrsk2rG94flWL9PO5JqylZTXBhlVh1Y2Jnbj8vq2LfJvtjsFEAKDmrFIk4lNPE5EI4HY8x4GeXnv20sP50WNN2TS9Cb2_EpB1fQtQ==&uniplatform=NZKPT&language=CHS)
-(with Sanxi Li and Xi Liu, *Review of Industrial Economics*, in Chinese)
-
-- [Data Factor Rights Confirmation and Regulation: Innovative Models and the Influence Mechanisms](https://xbsk.bjtu.edu.cn/CN/Y2025/V24/I3/36)
-(with Sanxi Li and Taiming Wang, *Journal of Beijing Jiaotong University (Social Sciences Edition)*, in Chinese)
-
-- [The Impact of the "Double Reduction" Policy from the Perspective of "Academic Competition": Educational Equity and Social Welfare](https://kns.cnki.net/kcms2/article/abstract?v=u3UHakgXwP9Hl7k9djMBfZbPQNrw-zF0lnH8ucRt-ZnMMOq-3FrXI8_oV3AgQHBU1Lwhi2O-8wZb-IzsL7M7U4c-lISSG-fsZkwwHuu8-kVVXaqzdl6KVsKcZT1pf7dDPvvJrtkMJs_0dUxGzqBkWw==&uniplatform=NZKPT&language=CHS)
-(with Kai Ding and Sanxi Li, *Renmin University of China Education Journal*, in Chinese)
-
-
-
